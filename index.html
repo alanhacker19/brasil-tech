@@ -3,235 +3,241 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brasil Tech — Tecnologia &amp; Engenharia de Software</title>
-  <meta name="description" content="Brasil Tech — Desenvolvimento de software, engenharia de áudio e aplicativos de alta precisão como o AutoAlign DSP." />
-  <style>
-    :root {
-      --bg: #080c12;
-      --surface: #101722;
-      --surface2: #162030;
-      --border: #223047;
-      --emerald: #00e676;
-      --cyan: #00e5ff;
-      --gold: #ffb300;
-      --text: #eaf1f8;
-      --muted: #8fa3bd;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at 20% 0%, #102436 0%, var(--bg) 52%);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    header {
-      border-bottom: 1px solid var(--border);
-      background: rgba(8, 12, 18, 0.85);
-      backdrop-filter: blur(10px);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-    .nav {
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      letter-spacing: 0.06em;
-      font-size: 16px;
-      text-decoration: none;
-      color: var(--text);
-    }
-    .brand-badge {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, var(--emerald), var(--cyan));
-      color: #061018;
-      display: grid;
-      place-items: center;
-      font-weight: 900;
-      font-size: 14px;
-    }
-    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 600;
-    }
-    .nav-links a:hover { color: var(--cyan); }
-    main { max-width: 1040px; margin: 0 auto; padding: 48px 20px 72px; }
-    .hero {
-      padding: 36px 28px;
-      border-radius: 18px;
-      background: linear-gradient(145deg, rgba(16, 23, 34, 0.95), rgba(12, 22, 34, 0.92));
-      border: 1px solid var(--border);
-      text-align: center;
-    }
-    .pill {
-      display: inline-block;
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: var(--emerald);
-      background: rgba(0, 230, 118, 0.12);
-      border: 1px solid rgba(0, 230, 118, 0.35);
-      margin-bottom: 14px;
-    }
-    h1 {
-      margin: 0 0 12px;
-      font-size: clamp(30px, 5vw, 48px);
-      line-height: 1.15;
-    }
-    .grad {
-      background: linear-gradient(90deg, var(--emerald), var(--cyan));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .hero p {
-      max-width: 660px;
-      margin: 0 auto 24px;
-      color: var(--muted);
-      font-size: 16px;
-    }
-    .cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 12px 20px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 14px;
-      text-decoration: none;
-    }
-    .btn-primary {
-      background: linear-gradient(90deg, var(--emerald), var(--cyan));
-      color: #061018;
-    }
-    .btn-outline {
-      border: 1px solid var(--border);
-      background: var(--surface2);
-      color: var(--text);
-    }
-    section { margin-top: 42px; }
-    h2 { font-size: 22px; margin: 0 0 16px; color: var(--cyan); }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px;
-    }
-    .card h3 { margin: 0 0 8px; font-size: 17px; color: var(--text); }
-    .card p { margin: 0; color: var(--muted); font-size: 14px; }
-    .tag {
-      display: inline-block;
-      margin-top: 12px;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 6px;
-      color: var(--gold);
-      background: rgba(255, 179, 0, 0.12);
-      border: 1px solid rgba(255, 179, 0, 0.35);
-    }
-    footer {
-      border-top: 1px solid var(--border);
-      text-align: center;
-      padding: 28px 20px;
-      color: var(--muted);
-      font-size: 13px;
-    }
-    footer a { color: var(--cyan); text-decoration: none; }
-  </style>
+  <title>Brasil Tech — Apps &amp; Jogos Oficiais</title>
+  <meta name="description" content="Brasil Tech — Estúdio oficial de aplicativos e jogos: AutoAlign DSP (Android e Windows), Poker Texas Hold'em Brasil, Clima Pro, Lumina, Velo e Aurea CAS Calculator." />
+  <link rel="icon" type="image/png" href="./img-brasil-tech-logo.png" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <header>
     <nav class="nav">
-      <a class="brand" href="#">
-        <span class="brand-badge">BT</span>
+      <a class="brand" href="./index.html">
+        <img src="./img-brasil-tech-logo.png" alt="Logo Brasil Tech" />
         <span>BRASIL TECH</span>
       </a>
       <div class="nav-links">
-        <a href="#produtos">Produtos</a>
-        <a href="#privacidade">Privacidade</a>
-        <a href="#contato">Contato</a>
+        <a href="#destaque">AutoAlign DSP</a>
+        <a href="#portfolio">Apps &amp; Jogos</a>
+        <a href="./privacidade.html">Políticas de Privacidade</a>
+        <a href="#contato">Suporte</a>
       </div>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <div class="pill">TECNOLOGIA &amp; ENGENHARIA DE SOFTWARE</div>
-      <h1>Software de precisão pela <span class="grad">Brasil Tech</span></h1>
-      <p>Desenvolvemos aplicativos móveis e desktop focados em processamento digital de sinais (DSP), engenharia de áudio automotivo e ferramentas técnicas de alto desempenho.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NWJCX2SRR75" target="_blank" rel="noopener">AutoAlign DSP na Microsoft Store</a>
-        <a class="btn btn-outline" href="#contato">Fale com o Suporte</a>
-      </div>
-    </section>
-
-    <section id="produtos">
-      <h2>Nossos Aplicativos</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>AutoAlign DSP</h3>
-          <p>Analisador acústico profissional para alinhamento de tempo, fase, polaridade e crossover de som automotivo com precisão sub-milissegundo (Transfer Function H1, Coerência, Farina Log-Sweep, IR/ETC e tabela pronta para processadores DSP).</p>
-          <span class="tag">Windows • Android • iOS</span>
-        </div>
-        <div class="card">
-          <h3>Processamento 100% Local</h3>
-          <p>Nossas ferramentas realizam toda a matemática DSP diretamente no hardware do usuário em 48 kHz de baixa latência, sem depender de nuvem e com privacidade total.</p>
-          <span class="tag">Baixa Latência • Zero Rastreamento</span>
-        </div>
-        <div class="card">
-          <h3>Suporte Técnico Dedicado</h3>
-          <p>Atualizações contínuas, manual integrado nos aplicativos e suporte direto em português e inglês para profissionais e entusiastas.</p>
-          <span class="tag">Brasil Tech Official</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="privacidade">
-      <h2>Política de Privacidade</h2>
-      <div class="card">
-        <p>Os aplicativos da <strong>Brasil Tech</strong>, incluindo o <strong>AutoAlign DSP</strong>, executam todo o processamento de áudio e cálculo DSP localmente no dispositivo do usuário. Não coletamos, não armazenamos externamente nem vendemos dados pessoais ou gravações de microfone.</p>
-        <p style="margin-top:12px;">
-          <a href="./privacidade.html" style="color:var(--cyan);font-weight:700;">Ler Política de Privacidade Completa (PT-BR / EN-US) →</a>
+      <div>
+        <div class="pill">BRASIL TECH STUDIO • APPS &amp; JOGOS</div>
+        <h1>Engenharia de Software, Áudio e <span class="grad">Experiências Digitais</span></h1>
+        <p class="lead">
+          Desenvolvemos aplicativos móveis e desktop de alto desempenho — desde medição acústica profissional com precisão de nível Smaart até jogos, clima, produtividade, telemetria e matemática simbólica.
         </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./autoalign-dsp.html">Conhecer AutoAlign DSP</a>
+          <a class="btn btn-outline" href="#portfolio">Ver Todos os 6 Apps</a>
+        </div>
+      </div>
+      <img class="hero-art" src="./img-brasil-tech-banner.jpg" alt="Brasil Tech — Tecnologia &amp; Engenharia de Software" />
+    </section>
+
+    <!-- Destaque Principal: AutoAlign DSP (Android e Windows) -->
+    <section id="destaque" class="section">
+      <div class="section-head">
+        <h2>Lançamento em Destaque</h2>
+        <p class="section-sub">Disponível para Android e Windows</p>
+      </div>
+      <div class="spotlight">
+        <div>
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:10px;">
+            <img class="app-icon" src="./img-autoalign-icon.png" alt="Ícone AutoAlign DSP" />
+            <div>
+              <h3 style="font-size:24px;margin:0;">AutoAlign DSP</h3>
+              <div class="badges" style="margin:6px 0 0;">
+                <span class="badge badge-emerald">ANDROID</span>
+                <span class="badge badge-cyan">WINDOWS (MICROSOFT STORE)</span>
+                <span class="badge badge-gold">PRECISÃO SMAART</span>
+              </div>
+            </div>
+          </div>
+          <p class="lead" style="font-size:15px;">
+            Alinhamento acústico profissional de som automotivo (Tempo, Fase, Polaridade e Crossover) com <strong>Transfer Function H1</strong>, <strong>Coerência</strong>, <strong>Farina Log-Sweep</strong>, <strong>Sincronismo Acústico</strong> e tabela pronta em <code>ms/cm</code> para processadores Stetsom, Taramps, Expert, Banda, Helix e Pioneer.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NWJCX2SRR75" target="_blank" rel="noopener">Baixar no Windows</a>
+            <a class="btn btn-outline" href="./autoalign-dsp.html">Página do AutoAlign DSP</a>
+            <a class="btn btn-outline" href="./privacidade-autoalign-dsp.html">Privacidade</a>
+          </div>
+        </div>
+        <img class="spotlight-shot" src="./img-autoalign-tf.jpg" alt="AutoAlign DSP — Gráfico Transfer Function e Fase" />
       </div>
     </section>
 
-    <section id="contato">
-      <h2>Contato &amp; Suporte</h2>
+    <!-- Portfólio Completo: Todos os 6 Apps e Jogos -->
+    <section id="portfolio" class="section">
+      <div class="section-head">
+        <h2>Nossos Aplicativos e Jogos</h2>
+        <p class="section-sub">6 projetos desenvolvidos pela Brasil Tech com páginas e políticas individuais</p>
+      </div>
+
+      <div class="grid">
+        <!-- 1. AutoAlign DSP -->
+        <article class="app-card">
+          <div class="app-card-top">
+            <img class="app-icon" src="./img-autoalign-icon.png" alt="AutoAlign DSP" />
+            <div>
+              <h3>AutoAlign DSP</h3>
+              <div class="badges" style="margin:4px 0 0;">
+                <span class="badge badge-emerald">Android</span>
+                <span class="badge badge-cyan">Windows</span>
+              </div>
+            </div>
+          </div>
+          <p class="app-desc">
+            Alinhamento acústico de som automotivo com precisão sub-milissegundo (&lt; 0,02 ms): Fase, Coerência, Farina Log-Sweep, Resposta ao Impulso (IR/ETC) e otimizador multi-vias para processadores DSP.
+          </p>
+          <div class="app-actions">
+            <a class="btn btn-primary" href="./autoalign-dsp.html">Detalhes</a>
+            <a class="priv-link" href="./privacidade-autoalign-dsp.html">Política de Privacidade →</a>
+          </div>
+        </article>
+
+        <!-- 2. Poker Texas Hold'em Brasil -->
+        <article class="app-card">
+          <div class="app-card-top">
+            <img class="app-icon" src="./img-poker.jpg" alt="Poker Texas Hold'em Brasil" />
+            <div>
+              <h3>Poker Texas Hold'em Brasil</h3>
+              <div class="badges" style="margin:4px 0 0;">
+                <span class="badge badge-gold">Jogo de Cartas</span>
+                <span class="badge badge-emerald">Android</span>
+              </div>
+            </div>
+          </div>
+          <p class="app-desc">
+            O clássico Texas Hold'em com visual de cassino moderno, mesas dinâmicas, fichas virtuais, estatísticas de mãos e jogabilidade fluida totalmente em português.
+          </p>
+          <div class="app-actions">
+            <a class="btn btn-outline" href="./poker-texas-holdem-brasil.html">Detalhes</a>
+            <a class="priv-link" href="./privacidade-poker-texas-holdem-brasil.html">Política de Privacidade →</a>
+          </div>
+        </article>
+
+        <!-- 3. Clima Pro -->
+        <article class="app-card">
+          <div class="app-card-top">
+            <img class="app-icon" src="./img-clima-pro.jpg" alt="Clima Pro" />
+            <div>
+              <h3>Clima Pro</h3>
+              <div class="badges" style="margin:4px 0 0;">
+                <span class="badge badge-cyan">Meteorologia</span>
+                <span class="badge badge-emerald">Android</span>
+              </div>
+            </div>
+          </div>
+          <p class="app-desc">
+            Previsão do tempo precisa hora a hora e estendida, alertas meteorológicos, sensação térmica, umidade, vento e pressão atmosférica em uma interface limpa e rápida.
+          </p>
+          <div class="app-actions">
+            <a class="btn btn-outline" href="./clima-pro.html">Detalhes</a>
+            <a class="priv-link" href="./privacidade-clima-pro.html">Política de Privacidade →</a>
+          </div>
+        </article>
+
+        <!-- 4. Lumina -->
+        <article class="app-card">
+          <div class="app-card-top">
+            <img class="app-icon" src="./img-lumina.jpg" alt="Lumina" />
+            <div>
+              <h3>Lumina</h3>
+              <div class="badges" style="margin:4px 0 0;">
+                <span class="badge badge-cyan">Experiência &amp; Produtividade</span>
+                <span class="badge badge-emerald">Android</span>
+              </div>
+            </div>
+          </div>
+          <p class="app-desc">
+            Design minimalista, desempenho instantâneo e controle inteligente pensado para oferecer clareza, foco e fluidez no uso diário.
+          </p>
+          <div class="app-actions">
+            <a class="btn btn-outline" href="./lumina.html">Detalhes</a>
+            <a class="priv-link" href="./privacidade-lumina.html">Política de Privacidade →</a>
+          </div>
+        </article>
+
+        <!-- 5. Velo -->
+        <article class="app-card">
+          <div class="app-card-top">
+            <img class="app-icon" src="./img-velo.jpg" alt="Velo" />
+            <div>
+              <h3>Velo</h3>
+              <div class="badges" style="margin:4px 0 0;">
+                <span class="badge badge-emerald">Velocidade &amp; Telemetria</span>
+                <span class="badge badge-cyan">Android</span>
+              </div>
+            </div>
+          </div>
+          <p class="app-desc">
+            Velocímetro digital de alta precisão e monitoramento de desempenho em tempo real com leitura nítida, histórico de velocidade máxima e interface automotiva de alto contraste.
+          </p>
+          <div class="app-actions">
+            <a class="btn btn-outline" href="./velo.html">Detalhes</a>
+            <a class="priv-link" href="./privacidade-velo.html">Política de Privacidade →</a>
+          </div>
+        </article>
+
+        <!-- 6. Aurea CAS Calculator -->
+        <article class="app-card">
+          <div class="app-card-top">
+            <img class="app-icon" src="./img-aurea-cas.jpg" alt="Aurea CAS Calculator" />
+            <div>
+              <h3>Aurea CAS Calculator</h3>
+              <div class="badges" style="margin:4px 0 0;">
+                <span class="badge badge-gold">Matemática &amp; CAS</span>
+                <span class="badge badge-emerald">Android</span>
+              </div>
+            </div>
+          </div>
+          <p class="app-desc">
+            Calculadora científica avançada com motor CAS (Computer Algebra System) para álgebra simbólica, derivadas, integrais, matrizes, equações e engenharia.
+          </p>
+          <div class="app-actions">
+            <a class="btn btn-outline" href="./aurea-cas-calculator.html">Detalhes</a>
+            <a class="priv-link" href="./privacidade-aurea-cas-calculator.html">Política de Privacidade →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Central de Políticas de Privacidade -->
+    <section class="section">
+      <div class="section-head">
+        <h2>Central de Políticas de Privacidade</h2>
+        <p class="section-sub">Links diretos e oficiais para Google Play Store e Microsoft Store</p>
+      </div>
+      <div class="policy-list">
+        <a class="policy-item" href="./privacidade-autoalign-dsp.html"><span>AutoAlign DSP</span><span>→</span></a>
+        <a class="policy-item" href="./privacidade-poker-texas-holdem-brasil.html"><span>Poker Texas Hold'em Brasil</span><span>→</span></a>
+        <a class="policy-item" href="./privacidade-clima-pro.html"><span>Clima Pro</span><span>→</span></a>
+        <a class="policy-item" href="./privacidade-lumina.html"><span>Lumina</span><span>→</span></a>
+        <a class="policy-item" href="./privacidade-velo.html"><span>Velo</span><span>→</span></a>
+        <a class="policy-item" href="./privacidade-aurea-cas-calculator.html"><span>Aurea CAS Calculator</span><span>→</span></a>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section">
+      <h2>Contato &amp; Suporte Oficial</h2>
       <div class="card">
-        <p><strong>Desenvolvedor:</strong> Brasil Tech (Brasil)</p>
-        <p style="margin-top:6px;"><strong>E-mail de suporte:</strong> <a href="mailto:xanduzinho82@outlook.com" style="color:var(--cyan);">xanduzinho82@outlook.com</a></p>
+        <p style="margin:0 0 8px;"><strong>Estúdio / Desenvolvedor:</strong> Brasil Tech (Brasil)</p>
+        <p style="margin:0 0 8px;"><strong>Site Oficial:</strong> <a href="https://brasiltechstudio.com.br">https://brasiltechstudio.com.br</a></p>
+        <p style="margin:0;"><strong>E-mail de Suporte:</strong> <a href="mailto:xanduzinho82@outlook.com">xanduzinho82@outlook.com</a></p>
       </div>
     </section>
   </main>
 
   <footer>
-    © 2026 <strong>Brasil Tech</strong> • brasiltechstudio.com.br — Todos os direitos reservados •
-    <a href="./privacidade.html">Política de Privacidade</a>
+    © 2026 <strong>Brasil Tech</strong> • <a href="https://brasiltechstudio.com.br">brasiltechstudio.com.br</a> — Todos os direitos reservados •
+    <a href="./privacidade.html">Políticas de Privacidade</a>
   </footer>
 </body>
 </html>
